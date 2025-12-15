@@ -46,6 +46,11 @@ namespace GymManagementSystem
             obj5.ShowDialog();
         }
 
+        private void dashboardToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            DashboardCharts obj6 = new DashboardCharts();
+            obj6.ShowDialog();
+        }
         private void deleteMemberToolStripMenuItem_Click(object sender, EventArgs e)
         {
             this.Close();
