@@ -61,6 +61,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DashboardCharts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashboardCharts.Designer.cs">
+      <DependentUpon>DashboardCharts.cs</DependentUpon>
+    </Compile>
     <Compile Include="DeleteMembers.cs">
       <SubType>Form</SubType>
     </Compile>
