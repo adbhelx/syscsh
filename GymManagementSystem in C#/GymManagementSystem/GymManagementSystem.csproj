@@ -138,6 +138,9 @@
     <Compile Include="ViewEquipment.Designer.cs">
       <DependentUpon>ViewEquipment.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="DashboardCharts.resx">
+      <DependentUpon>DashboardCharts.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="DeleteMembers.resx">
       <DependentUpon>DeleteMembers.cs</DependentUpon>
     </EmbeddedResource>
