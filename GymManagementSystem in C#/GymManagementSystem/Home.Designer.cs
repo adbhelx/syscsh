@@ -52,6 +52,7 @@
             this.equipmentToolStripMenuItem,
             this.searchMemberToolStripMenuItem,
             this.updateMemberToolStripMenuItem,
+            this.dashboardToolStripMenuItem,
             this.deleteMemberToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
